@@ -1,0 +1,5 @@
+{
+  "name": "ServiceNow AI Developer Assistant",
+  "description": "An AI-powered assistant to accelerate ServiceNow development by generating scripts, analyzing code for potential issues, and providing predictive analysis for support tickets.",
+  "requestFramePermissions": []
+}
